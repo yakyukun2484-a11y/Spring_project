@@ -23,8 +23,6 @@ public class MinusController {
 			result = String.valueOf(minusService.minus(minuend, subtrahend));
 			model.addAttribute("result", result);
 		}
-		//		result = String.valueOf(minusService.minus(minuend, subtrahend));
-		//		model.addAttribute("result", result);
 		return "minus.html";
 	}
 

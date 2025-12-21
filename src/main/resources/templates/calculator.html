@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+	<meta charset="utf-8" />
+	<title>計算機</title>
+</head>
+
+<body>
+	<h1>計算機</h1>
+	<form action="calculator" method="get">
+		<input type="number" name="num1" th:value="${num1}">
+		<select name="selecter">
+			<option value="plus" th:selected="${selecter == 'plus'}">+</option>
+			<option value="minus" th:selected="${selecter == 'minus'}">-</option>
+			<option value="multiplication" th:selected="${selecter == 'multiplication'}">×</option>
+			<option value="division" th:selected="${selecter == 'division'}">÷</option>
+		</select>
+		<input type="number" name="num2" th:value="${num2}"> <button type="submit">＝</button>
+	</form>
+	<p th:if="${result != null}" th:text="${result}"></p>
+</body>
+
+</html>
